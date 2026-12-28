@@ -1,1 +1,67 @@
+{
+  "allowed_codes": [
+    "FVUFM-RUUTZ-MSPPV-MONF2"
 
+  ],
+  "protected_files": [
+    "LineageEffect.u",
+    "lineageeffect2a.u",
+    "LineageEffect3a.u",
+    "LineageSkillEffect.u",
+    "skillgrp.dat",
+    "L2GameDataName.dat",
+    "user.ini",
+    "LineageEffect3.u",
+    "SysTextures/LineageEffectsTextures2a.utx",
+    "SysTextures/LineageEffectsTextures3.utx",
+    "SysTextures/LineageEffectsTextures4.utx"
+  ],
+  "files": [
+    {
+      "name": "system/LineageEffect.u",
+      "url": "https://github.com/casper1new1-lgtm/H5new/raw/refs/heads/main/LineageEffect.u",
+      "sha256": "17173f7366bf9095796fc636a210f828d1071dec267c6912c85b08275bda8ad4"
+    },
+    {
+      "name": "system/LineageEffect3.u",
+      "url": "https://github.com/casper1new1-lgtm/H5new/raw/refs/heads/main/LineageEffect3.u"
+    },
+    {
+      "name": "system/LineageEffect2a.u",
+      "url": "https://github.com/casper1new1-lgtm/exilium/raw/refs/heads/main/LineageEffect2a.u"
+    },
+    {
+      "name": "system/LineageEffect3a.u",
+      "url": "https://github.com/casper1new1-lgtm/exilium/raw/refs/heads/main/LineageEffect3a.u"
+    },
+    {
+      "name": "system/LineageSkillEffect.u",
+      "url": "https://github.com/casper1new1-lgtm/H5new/raw/refs/heads/main/LineageSkillEffect.u"
+    },
+    {
+      "name": "system/Skillgrp.dat",
+      "url": "https://github.com/casper1new1-lgtm/exilium/raw/refs/heads/main/Skillgrp.dat"
+    },
+    {
+      "name": "system/L2GameDataName.dat",
+      "url": "https://github.com/casper1new1-lgtm/exilium/raw/refs/heads/main/L2GameDataName.dat"
+    },
+    {
+      "name": "SysTextures/LineageEffectsTextures3.utx",
+      "url": "https://github.com/casper1new1-lgtm/H5new/raw/refs/heads/main/LineageEffectsTextures3.utx"
+    },
+    {
+      "name": "SysTextures/LineageEffectsTextures4.utx",
+      "url": "https://github.com/casper1new1-lgtm/H5new/raw/refs/heads/main/LineageEffectsTextures4.utx"
+    },
+    {
+      "name": "system/user.ini",
+      "url": "https://github.com/casper1new1-lgtm/exilium/raw/refs/heads/main/user.ini"
+    },
+    {
+      "name": "SysTextures/LineageEffectsTextures2a.utx",
+      "url": "https://github.com/casper1new1-lgtm/H5new/raw/refs/heads/main/LineageEffectsTextures2a.utx"
+    }
+
+  ]
+}
